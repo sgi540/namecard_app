@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff9f0"/>
+      <stop offset="100%" stop-color="#efe4d6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff7a45"/>
+      <stop offset="100%" stop-color="#f4b552"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" rx="34" fill="url(#bg)"/>
+  <rect x="50" y="40" width="800" height="420" rx="24" fill="none" stroke="#8a7767" stroke-dasharray="12 10" opacity="0.2"/>
+  <path d="M0 0h330c-28 90-104 142-232 156H0z" fill="#1f2937"/>
+  <rect x="84" y="84" width="124" height="6" rx="3" fill="url(#accent)"/>
+  <text x="84" y="72" fill="#fff7ee" font-size="22" font-family="Pretendard GOV, Pretendard, sans-serif" font-weight="700">JINIWORKS</text>
+  <circle cx="758" cy="122" r="112" fill="#fb923c" opacity="0.08"/>
+  <path d="M558 360c74-38 148-52 284-24" fill="none" stroke="#fb923c" stroke-width="4" opacity="0.2"/>
+  <text x="626" y="98" fill="#5f564f" font-size="18" font-family="Pretendard GOV, Pretendard, sans-serif" font-weight="600" letter-spacing="7">DEPARTMENT CARD</text>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "name": "business-card-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "db:seed": "node prisma/seed.mjs",
+    "db:setup": "npm run prisma:push && npm run db:seed",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "node prisma/setup.mjs",
+    "templates:jiniworks-base": "node scripts/generate-jiniworks-base-pdfs.mjs",
+    "worker:dry-run": "node worker/jobs/generate-business-card.mjs --dry-run"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@prisma/adapter-better-sqlite3": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "better-sqlite3": "^12.9.0",
+    "dotenv": "^17.4.2",
+    "next": "^16.2.4",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.5",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.4",
+    "prisma": "^7.8.0",
+    "typescript": "^6.0.3"
+  }
+}

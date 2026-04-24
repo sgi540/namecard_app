@@ -1,0 +1,85 @@
+{
+  "code": "jiniworks",
+  "name": "Jiniworks Department",
+  "size": {
+    "widthMm": 90,
+    "heightMm": 50,
+    "bleedMm": 1
+  },
+  "previewAssets": {
+    "front": "preview-front.png",
+    "back": "preview-back.svg"
+  },
+  "printAssets": {
+    "front": "print-front.pdf",
+    "back": "print-back.pdf"
+  },
+  "fontAssets": {
+    "regular": "nanum-gothic/NanumGothic-Regular.ttf",
+    "bold": "nanum-gothic/NanumGothic-Bold.ttf"
+  },
+  "exportPreset": {
+    "format": "PDF/X-1a",
+    "colorMode": "CMYK",
+    "embedFonts": true
+  },
+  "overlaySlots": [
+    {
+      "key": "nameKr",
+      "page": "front",
+      "xMm": 82.4,
+      "yMm": 18.5,
+      "font": "bold",
+      "fontSizePt": 20,
+      "color": "#18181b",
+      "maxWidthMm": 20,
+      "fitMode": "shrink",
+      "textAlign": "end"
+    },
+    {
+      "key": "departmentTitle",
+      "page": "front",
+      "xMm": 82.4,
+      "yMm": 21.6,
+      "font": "regular",
+      "fontSizePt": 10.5,
+      "color": "#2b2b2b",
+      "maxWidthMm": 30,
+      "fitMode": "shrink",
+      "textAlign": "end"
+    },
+    {
+      "key": "officeTelLine",
+      "page": "front",
+      "xMm": 30.2,
+      "yMm": 40.8,
+      "font": "regular",
+      "fontSizePt": 8.3,
+      "color": "#d92c20",
+      "maxWidthMm": 22,
+      "fitMode": "shrink"
+    },
+    {
+      "key": "mobile",
+      "page": "front",
+      "xMm": 17.8,
+      "yMm": 45,
+      "font": "regular",
+      "fontSizePt": 8.3,
+      "color": "#d92c20",
+      "maxWidthMm": 20,
+      "fitMode": "shrink"
+    },
+    {
+      "key": "email",
+      "page": "front",
+      "xMm": 46.4,
+      "yMm": 45,
+      "font": "regular",
+      "fontSizePt": 8,
+      "color": "#d92c20",
+      "maxWidthMm": 26,
+      "fitMode": "shrink"
+    }
+  ]
+}

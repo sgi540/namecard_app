@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d232c"/>
+      <stop offset="100%" stop-color="#101419"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff9e59"/>
+      <stop offset="100%" stop-color="#ff6a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" rx="34" fill="url(#bg)"/>
+  <rect x="0" y="0" width="168" height="500" rx="34" fill="url(#accent)"/>
+  <rect x="52" y="48" width="796" height="404" rx="24" fill="none" stroke="#f8c68d" stroke-dasharray="10 10" opacity="0.16"/>
+  <text x="52" y="86" fill="#fff7ee" font-size="26" font-family="Paperlogy, Pretendard GOV, sans-serif" font-weight="700">jw</text>
+  <path d="M230 118h598" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.16"/>
+  <path d="M230 152h428" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.08"/>
+  <circle cx="776" cy="114" r="64" fill="#f6c68d" opacity="0.12"/>
+  <text x="230" y="94" fill="#ffcf9a" font-size="18" font-family="Pretendard GOV, Pretendard, sans-serif" font-weight="600" letter-spacing="8">JINIWORKS CONTACT</text>
+</svg>

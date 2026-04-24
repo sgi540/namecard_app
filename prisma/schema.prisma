@@ -1,0 +1,71 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum RequestStatus {
+  submitted
+  reviewing
+  ready
+  needs_revision
+  completed
+}
+
+enum TemplateCode {
+  standard
+  executive
+  jiniworks
+}
+
+model BusinessCardRequest {
+  id           String        @id @default(cuid())
+  nameKr       String
+  nameEn       String        @default("")
+  title        String
+  department   String        @default("")
+  mobile       String
+  email        String
+  officeTel    String        @default("")
+  address      String        @default("")
+  templateCode TemplateCode
+  notes        String        @default("")
+  status       RequestStatus @default(submitted)
+  previewPath  String?
+  pdfPath      String?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  outputJobs   OutputJob[]
+}
+
+model TemplateDefinition {
+  id         String       @id @default(cuid())
+  code       TemplateCode @unique
+  name       String
+  cdrPath    String
+  configPath String
+  active     Boolean      @default(true)
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+}
+
+model OutputJob {
+  id         String               @id @default(cuid())
+  requestId  String
+  status     OutputJobStatus      @default(queued)
+  startedAt  DateTime?
+  finishedAt DateTime?
+  log        String               @default("")
+  createdAt  DateTime             @default(now())
+  updatedAt  DateTime             @updatedAt
+  request    BusinessCardRequest  @relation(fields: [requestId], references: [id], onDelete: Cascade)
+}
+
+enum OutputJobStatus {
+  queued
+  running
+  completed
+  failed
+}

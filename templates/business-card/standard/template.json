@@ -1,0 +1,72 @@
+{
+  "code": "standard",
+  "name": "Standard Signature",
+  "size": {
+    "widthMm": 90,
+    "heightMm": 50,
+    "bleedMm": 2
+  },
+  "exportPreset": {
+    "format": "PDF/X-1a",
+    "colorMode": "CMYK",
+    "embedFonts": true
+  },
+  "textSlots": [
+    {
+      "key": "nameKr",
+      "page": "front",
+      "objectName": "name_kr",
+      "maxChars": 12,
+      "fitMode": "shrink"
+    },
+    {
+      "key": "nameEn",
+      "page": "front",
+      "objectName": "name_en",
+      "maxChars": 20,
+      "fitMode": "tracking"
+    },
+    {
+      "key": "title",
+      "page": "front",
+      "objectName": "title",
+      "maxChars": 22,
+      "fitMode": "multiline"
+    },
+    {
+      "key": "department",
+      "page": "front",
+      "objectName": "department",
+      "maxChars": 18,
+      "fitMode": "multiline"
+    },
+    {
+      "key": "mobile",
+      "page": "front",
+      "objectName": "mobile",
+      "maxChars": 13,
+      "fitMode": "fixed"
+    },
+    {
+      "key": "email",
+      "page": "front",
+      "objectName": "email",
+      "maxChars": 30,
+      "fitMode": "shrink"
+    },
+    {
+      "key": "officeTel",
+      "page": "back",
+      "objectName": "office_tel",
+      "maxChars": 13,
+      "fitMode": "fixed"
+    },
+    {
+      "key": "address",
+      "page": "back",
+      "objectName": "address",
+      "maxChars": 42,
+      "fitMode": "multiline"
+    }
+  ]
+}
